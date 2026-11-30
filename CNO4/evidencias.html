@@ -3,1075 +3,525 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Road to Hall of Fame | Portafolio CNO IV</title>
+  <meta name="description" content="Índice de actividades y proyectos del portafolio de Seguridad Informática CNO IV.">
+  <title>Índice-Portafolio | Road to Hall of Fame</title>
   <style>
-  /* ==========================================================================
-     1. ESTILOS BASE Y REINICIO
-     ========================================================================== */
-  * {
-    box-sizing: border-box;
-  }
-
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background-color: #000000;
-    color: #ffffff;
-    line-height: 1.6;
-  }
-
-  /* ==========================================================================
-     2. NAVEGACIÓN Y HEADER (NEGRO CON ACENTOS DORADOS)
-     ========================================================================== */
-  .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-    padding: 12px 24px;
-    border-bottom: 1px solid #222;
-    background: #0a0a0a;
-    color: #ffffff;
-  }
-
-  .navbar a {
-    color: #ffffff;
-    text-decoration: none;
-    transition: color 0.2s ease;
-  }
-
-  .navbar a:hover, 
-  .navbar a.active {
-    color: #d4af37;
-  }
-
-  .logo {
-    display: flex;
-    gap: 0.75rem;
-    align-items: center;
-  }
-
-  .logo-image {
-    border-radius: 6px;
-  }
-
-  .logo-text strong {
-    display: block;
-    color: #fff;
-    font-size: 0.95rem;
-  }
-
-  .logo-text span {
-    color: #bbb;
-    font-size: 0.85rem;
-  }
-
-  .logo-text small {
-    color: #888;
-    font-size: 0.75rem;
-  }
-
-  nav {
-    display: flex;
-    gap: 0.6rem;
-    align-items: center;
-    flex-wrap: wrap;
-  }
-
-    .project-image img {
-  max-width: 500px;
-  width: 100%;
-  height: auto;
-  display: block; /* Opcional: evita espacios extra debajo de la imagen */
-}
-
-  nav a {
-    padding: 0.25rem 0.5rem;
-    border-radius: 4px;
-  }
-
-  /* Dropdown Navegación */
-  .nav-dropdown {
-    position: relative;
-    display: inline-block;
-  }
-
-  .dropdown-toggle {
-    background: transparent;
-    border: 1px solid #444;
-    padding: 0.25rem 0.5rem;
-    cursor: pointer;
-    border-radius: 4px;
-    color: #fff;
-    font-size: 0.9rem;
-  }
-
-  .dropdown-toggle:hover {
-    background: #222;
-  }
-
-  .dropdown-menu {
-    position: absolute;
-    left: 0;
-    top: calc(100% + 6px);
-    list-style: none;
-    margin: 0;
-    padding: 0.25rem 0;
-    background: #111;
-    border: 1px solid #333;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
-    min-width: 160px;
-    z-index: 20;
-    border-radius: 4px;
-  }
-
-  .dropdown-menu[hidden] {
-    display: none;
-  }
-
-  .dropdown-menu li a {
-    display: block;
-    padding: 0.4rem 0.8rem;
-    color: #fff;
-    text-decoration: none;
-  }
-
-  .dropdown-menu li a:hover {
-    background: #222;
-    color: #d4af37;
-  }
-
-  /* ==========================================================================
-     3. SECCIONES DE ACTIVIDADES (HERO / CARDS DE CONTENIDO)
-     ========================================================================== */
-  main {
-    max-width: 1000px;
-    margin: 40px auto;
-    padding: 0 20px;
-  }
-
-  .activity-section {
-    background: #0a0a0a;
-    border: 1px solid #222222;
-    border-radius: 12px;
-    padding: 30px;
-    margin-bottom: 40px;
-    text-align: center;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
-  }
-
-  .activity-section:hover {
-    border-color: #d4af37;
-    box-shadow: 0 6px 25px rgba(212, 175, 55, 0.15);
-  }
-
-  .activity-section h1 {
-    margin-top: 0;
-    font-size: 2rem;
-    color: #d4af37;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-  }
-
-  .activity-section p {
-    color: #cccccc;
-    font-size: 1.1rem;
-    max-width: 800px;
-    margin: 10px auto 25px auto;
-  }
-
-  /* Botones para abrir el PDF y visualizar el HTML */
-  .button-group {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin: 0 0 25px;
-  }
-
-  .action-button {
-    display: inline-block;
-    padding: 10px 24px;
-    font: inherit;
-    font-weight: bold;
-    text-decoration: none;
-    text-align: center;
-    border: 2px solid transparent;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: background-color 0.2s ease, color 0.2s ease,
-                border-color 0.2s ease, transform 0.15s ease;
-  }
-
-  .pdf-button {
-    background-color: #ffffff;
-    color: #000000;
-    border-color: #ffffff;
-  }
-
-  .pdf-button:hover {
-    background-color: #d4af37;
-    color: #000000;
-    border-color: #d4af37;
-    transform: translateY(-2px);
-  }
-
-  .html-button {
-    background-color: #0d6efd;
-    color: #ffffff;
-    border-color: #0d6efd;
-  }
-
-  .html-button:hover {
-    background-color: #0b5ed7;
-    border-color: #0b5ed7;
-    transform: translateY(-2px);
-  }
-
-  .button-group .pdf-button,
-  .button-group .html-button {
-    margin-bottom: 0;
-  }
-
-  /* Contenedor e iframe del Visor de PDF */
-  .pdf-container {
-    position: relative;
-    width: 100%;
-    height: 600px;
-    border-radius: 8px;
-    overflow: hidden;
-    border: 1px solid #333333;
-    background: #111111;
-  }
-
-  .pdf-container iframe {
-    width: 100%;
-    height: 100%;
-    border: none;
-  }
-
-
-  /* ==========================================================================
-     4. FOOTER
-     ========================================================================== */
-  footer {
-    margin-top: 60px;
-    padding: 30px 20px;
-    text-align: center;
-    color: #777777;
-    border-top: 1px solid #1a1a1a;
-    background: #000000;
-    font-size: 0.9rem;
-  }
-
-  footer p {
-    margin: 5px 0;
-  }
-
-  footer .security {
-    color: #555555;
-    font-size: 0.8rem;
-  }
-
-  @media (max-width: 700px) {
-    .navbar {
-      flex-direction: column;
-      align-items: flex-start;
-      padding: 14px 16px;
+    :root {
+      --bg: #000;
+      --panel: #0b0b0b;
+      --panel-2: #111;
+      --gold: #d4af37;
+      --gold-soft: #a98b2c;
+      --text: #f5f5f5;
+      --muted: #aaa;
+      --line: #292929;
+      --blue: #1769d2;
     }
 
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.25rem;
+      padding: 12px 24px;
+      background: #0a0a0a;
+      border-bottom: 1px solid #222;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      min-width: 230px;
+    }
+
+    .logo img {
+      width: 38px;
+      height: 38px;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    .logo-text strong, .logo-text span, .logo-text small { display: block; }
+    .logo-text strong { font-size: .95rem; }
+    .logo-text span { color: #bbb; font-size: .85rem; }
+    .logo-text small { color: #888; font-size: .75rem; }
+
     nav {
-      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: .55rem;
+    }
+
+    nav a {
+      padding: .35rem .55rem;
+      border-radius: 4px;
+      color: #eee;
+      font-size: .9rem;
+      text-decoration: none;
+      transition: color .2s, background .2s;
+    }
+
+    nav a:hover, nav a.active {
+      color: var(--gold);
+      background: #171717;
     }
 
     main {
-      margin: 24px auto;
-      padding: 0 12px;
+      width: min(1100px, calc(100% - 32px));
+      margin: 42px auto 64px;
     }
 
-    .activity-section {
-      padding: 20px 14px;
+    .hero {
+      padding: clamp(24px, 5vw, 42px);
+      margin-bottom: 28px;
+      text-align: center;
+      background: linear-gradient(145deg, #101010, #070707);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 8px 28px rgba(0,0,0,.45);
     }
 
-    .activity-section h1 {
-      font-size: 1.55rem;
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--gold);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
     }
 
-    .pdf-container {
-      height: 460px;
+    h1 {
+      margin: 0;
+      color: var(--gold);
+      font-size: clamp(1.8rem, 5vw, 2.65rem);
+      line-height: 1.2;
+      letter-spacing: .04em;
+      text-transform: uppercase;
     }
 
-    .action-button {
+    .hero p {
+      max-width: 760px;
+      margin: 14px auto 0;
+      color: #c9c9c9;
+    }
+
+    .summary {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .summary span {
+      padding: 7px 13px;
+      border: 1px solid #383838;
+      border-radius: 999px;
+      color: #ddd;
+      background: #111;
+      font-size: .86rem;
+    }
+
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin: 24px 0 14px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar h2 {
+      margin: 0;
+      color: var(--gold);
+      font-size: 1.2rem;
+    }
+
+    .search {
+      width: min(100%, 320px);
+      padding: 11px 13px;
+      border: 1px solid #393939;
+      border-radius: 7px;
+      outline: none;
+      background: #101010;
+      color: white;
+      font: inherit;
+    }
+
+    .search:focus { border-color: var(--gold); }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--panel);
+    }
+
+    table {
       width: 100%;
+      border-collapse: collapse;
+      min-width: 720px;
     }
-  }
-</style>
+
+    thead { background: #151515; }
+
+    th, td {
+      padding: 15px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      vertical-align: middle;
+    }
+
+    th {
+      color: var(--gold);
+      font-size: .78rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: #121212; }
+
+    .code {
+      width: 105px;
+      color: var(--gold);
+      font-weight: 750;
+      white-space: nowrap;
+    }
+
+    .activity-title { font-weight: 650; }
+    .category {
+      display: inline-block;
+      margin-top: 4px;
+      color: #888;
+      font-size: .78rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .link-btn {
+      display: inline-block;
+      padding: 7px 12px;
+      border: 1px solid var(--gold-soft);
+      border-radius: 6px;
+      color: var(--gold);
+      background: #15120a;
+      font-size: .84rem;
+      font-weight: 650;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform .15s, background .2s, color .2s;
+    }
+
+    .link-btn:hover {
+      transform: translateY(-1px);
+      color: #000;
+      background: var(--gold);
+    }
+
+    .link-btn.pdf {
+      border-color: #555;
+      color: #eee;
+      background: #191919;
+    }
+
+    .link-btn.pdf:hover {
+      color: #000;
+      border-color: var(--gold);
+      background: var(--gold);
+    }
+
+    .note {
+      margin: 14px 2px 0;
+      color: #888;
+      font-size: .82rem;
+    }
+
+    .empty {
+      display: none;
+      padding: 24px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    footer {
+      padding: 28px 18px;
+      border-top: 1px solid #1d1d1d;
+      color: #777;
+      background: #050505;
+      text-align: center;
+      font-size: .88rem;
+    }
+
+    footer p { margin: 4px 0; }
+
+    @media (max-width: 760px) {
+      .navbar { align-items: flex-start; flex-direction: column; padding: 14px 16px; }
+      nav { justify-content: flex-start; width: 100%; }
+      main { margin-top: 24px; }
+      .toolbar { align-items: stretch; flex-direction: column; }
+      .search { width: 100%; }
+    }
+
+    @media print {
+      body { color: #111; background: #fff; }
+      .navbar, .search, .links, footer { display: none; }
+      .hero, .table-wrap { color: #111; background: #fff; box-shadow: none; }
+      h1, .toolbar h2, th, .code { color: #755d13; }
+      td, th { border-color: #ccc; }
+    }
+  </style>
 </head>
 <body>
-
-<header>
-    <div class="navbar">
-      <div class="logo">
-        <img src="img/logo.png" alt="Logo" class="logo-image" width="38" height="38">
-        <div class="logo-text">
-          <strong>Quetzal · Alias сумерки</strong>
-          <span>CNO IV – Seguridad Informática</span><br>
-          <small>Universidad Politécnica de San Luis Potosí · Semestre 2026</small>
-        </div>
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.png" alt="Logotipo del portafolio" onerror="this.style.display='none'">
+      <div class="logo-text">
+        <strong>Quetzal · Alias сумерки</strong>
+        <span>CNO IV – Seguridad Informática</span>
+        <small>Universidad Politécnica de San Luis Potosí · Semestre 2026</small>
       </div>
-
-      <nav aria-label="Navegación principal">
-        <a href="index.html#inicio">Inicio</a>
-        <a href="index.html#presentacion">Presentación</a>
-        <a href="index.html#perfil">Perfil</a>
-        <a href="index.html#tecnologias">Tecnologías</a>
-
-        <!-- Enlace a Proyectos -->
-        <a href="evidencias.html">Evidencias</a>
-
-        <!-- Desplegable Proyectos -->
-        <div class="nav-dropdown" aria-haspopup="true">
-          <button class="dropdown-toggle" aria-expanded="false" aria-controls="proyectos-list">Proyectos ▾</button>
-          <ul id="proyectos-list" class="dropdown-menu" hidden>
-            <li><a href="proyectos.html#pr01">PR01</a></li>
-            <li><a href="proyectos.html#pr02">PR02</a></li>
-            <li><a href="proyectos.html#pr03">PR03</a></li>
-          </ul>
-        </div>
-
-        <a href="Road_to_hall_of_fame.html" class="active">Road to Hall of Fame</a>
-        <a href="index.html#contacto">Contacto</a>
-      </nav>
     </div>
+
+    <nav aria-label="Navegación principal">
+      <a href="index.html" target="_blank" rel="noopener noreferrer">Inicio</a>
+      <a href="evidencias.html" target="_blank" rel="noopener noreferrer">Evidencias</a>
+      <a href="proyectos.html" target="_blank" rel="noopener noreferrer">Proyectos</a>
+      <a href="Road_to_hall_of_fame.html" target="_blank" rel="noopener noreferrer">Road to Hall of Fame</a>
+      <a href="indice-portafolio.html" class="active" aria-current="page" target="_blank" rel="noopener noreferrer">Índice-Portafolio</a>
+    </nav>
   </header>
 
-
-  <!-- CONTENIDO -->
   <main>
-    <!-- ACTIVIDAD 01 -->
-    <section class="hero activity-section">
-
-      <h1>Actividad 01</h1>
-
+    <section class="hero">
+      <p class="eyebrow">Portafolio académico · CNO IV</p>
+      <h1>Índice-Portafolio</h1>
       <p>
-        <strong>Análisis del ciberataque a EQUIFAX</strong>
+        Relación general de las actividades y proyectos desarrollados durante el semestre.
+        Cada registro permite consultar la evidencia publicada y abrir su documento PDF.
       </p>
-
-      <div class="button-group">
-<a href="Act01_cno4.pdf"
-         target="_blank" rel="noopener noreferrer"
-         class="pdf-button">
-        Abrir PDF
-      </a>
-        <button type="button" class="action-button html-button" onclick="cargarVista(this, 'actividades/act01.html')">
-          Ver Página HTML
-        </button>
+      <div class="summary" aria-label="Resumen del portafolio">
+        <span>18 actividades y proyectos</span>
+        <span>Seguridad informática</span>
+        <span>Semestre 2026</span>
       </div>
-
-      <div class="pdf-container">
-        <iframe
-          src="Act01_cno4.pdf"
-          title="Actividad 01" class="content-frame">
-        </iframe>
-      </div>
-
     </section>
 
-    <!-- ACTIVIDAD 03 -->
-    <section class="hero activity-section">
-
-      <h1>Actividad 03</h1>
-
-      <p>
-        <strong>No presiones ESC... Todavía... Documentación</strong>
-      </p>
-
-      <div class="button-group">
-<a href="Act03_cno4.pdf"
-         target="_blank" rel="noopener noreferrer"
-         class="pdf-button">
-        Abrir PDF
-      </a>
-        <button type="button" class="action-button html-button" onclick="cargarVista(this, 'actividades/act03.html')">
-          Ver Página HTML
-        </button>
-      </div>
-
-      <div class="pdf-container">
-        <iframe
-          src="Act03_cno4.pdf"
-          title="Actividad 03" class="content-frame">
-        </iframe>
-      </div>
-
-    </section>
-
-    
-    <section class="hero activity-section">
-
-      <h1>Actividad 04</h1>
-
-      <p>
-        <strong>Una página demasiado convincente Documentación</strong>
-      </p>
-
-      <div class="button-group">
-<a href="Act04_cno4.pdf"
-         target="_blank" rel="noopener noreferrer"
-         class="pdf-button">
-        Abrir PDF
-      </a>
-        <button type="button" class="action-button html-button" onclick="cargarVista(this, 'actividades/act04.html')">
-          Ver Página HTML
-        </button>
-      </div>
-
-      <div class="pdf-container">
-        <iframe
-          src="Act04_cno4.pdf"
-          title="Actividad 04" class="content-frame">
-        </iframe>
-      </div>
-
-    </section>
-
-    <section class="hero activity-section">
-
-      <h1>PR 01</h1>
-
-      <p>
-        <strong>PR De la teoría a la práctica: walkthroughen acción (guía y video). Informe y video de investigación: Walkthrough de la máquina DigitalWorldLocal — Snakeoil (VulnHub)</strong>
-      </p>
-
-      <div class="button-group">
-<a href="PR01_184286.pdf"
-         target="_blank" rel="noopener noreferrer"
-         class="pdf-button">
-        Abrir PDF
-      </a>
-        <button type="button" class="action-button html-button" onclick="cargarVista(this, 'https://quetzaljimenez.github.io/CNO4/proyectos.html')">
-          Ver Página HTML
-        </button>
-      </div>
-
-      <div class="pdf-container">
-        <iframe
-          src="PR01_184286.pdf"
-          title="PR_01" class="content-frame">
-        </iframe>
-      </div>
-
-    </section>
-
-
-<section class="hero activity-section">
-
-  <h1>Act06</h1>
-
-  <p>
-    <strong>ROAD TO HALL OF FAME</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="pdf/Road_to_hall_of_fame.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'Road_to_hall_of_fame.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="pdf/Road_to_hall_of_fame.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-    <section class="hero activity-section">
-
-  <h1>Act07</h1>
-
-  <p>
-    <strong>LAB: FILE PATH TRAVERSAL SIMPLE CASE </strong>
-  </p>
-
-  <div class="button-group">
-    <a href="Act07_cno4.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act07.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="Act07_cno4.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>Act08</h1>
-
-  <p>
-    <strong>LAB: FILE PATH TRAVERSAL ABSOLUTE PATH BYPASS</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="Act08_cno4.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act08.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="Act08_cno4.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>Act09</h1>
-
-  <p>
-    <strong>LAB: TRAVERSAL SEQUENCES STRIPPED NON-RECURSIVELY</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="Act09_cno4.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act09.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="Act09_cno4.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>Act10</h1>
-
-  <p>
-    <strong>LAB: TRAVERSAL SEQUENCES STRIPPED WITH SUPERFLUOUS URL-DECODE</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="Act10_cno4.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act10.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="Act10_cno4.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-
-<section class="hero activity-section">
-
-  <h1>Act11</h1>
-
-  <p>
-    <strong>LAB: VALIDATION OF START OF PATH</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="Act11_cno4.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act11.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="Act11_cno4.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>Act12</h1>
-
-  <p>
-    <strong>LAB: VALIDATION OF FILE EXTENSION WITH NULL BYTE BYPASS</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="Act12_cno4.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act12.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="Act12_cno4.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>Act13</h1>
-
-  <p>
-    <strong>LAB: EXPLOTACIÓN DE MÁQUINA VULNERABLE — SAMBA ENUMERATION + DIRTY COW</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="Act13_cno4.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act13.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="Act13_cno4.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>Act14</h1>
-
-  <p>
-    <strong>Ciberseguridad en una mirada</strong>
-    <br> Infografía: Protección de datos y privacidad
-  </p>
-
-  <div class="button-group">
-    <a href="pdf/Actividad14_Proteccion_Datos.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act14.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="pdf/Actividad14_Proteccion_Datos.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>PR02</h1>
-
-  <p>
-    <strong>PR02 · Investigación y análisis de vulnerabilidades, laboratorio Interefas 20 CTF</strong>
-  </p>
-
-
-  <p>
-    El objetivo fue resolver y documentar 20 banderas mediante
-    el análisis de peticiones HTTP, cookies, parámetros,
-    controles de acceso, registros de auditoría y otros
-    elementos técnicos del entorno. Cada reto permitió estudiar
-    diferentes fallos de seguridad y recopilar evidencias
-    para respaldar los resultados obtenidos. De acuerdo con la ISO 27001.
-  </p>
-
-  <div class="project-image">
-    <img
-      src="INTERAFAS_184286_MINUTA.png"
-      alt="Minuta del proyecto de ciberseguridad INTERAFAS"
-      loading="lazy">
-  </div>
-
-  <a
-    href="https://drive.google.com/file/d/1Lg0dS_ss24z1n5005cfbYfHTf56p458x/view?usp=sharing"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="pdf-button">
-    Descargar laboratorio INTERAFAS (.ZIP)
-  </a>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>Act15</h1>
-
-  <p>
-    <strong>LA FOTOGRAFÍA COMO TESTIGO: EXTRACCIÓN DE METADATOS GPS PARA GEOLOCALIZACIÓN</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="actividades/Act15.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act15.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="actividades/Act15.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>Act16</h1>
-
-  <p>
-    <strong>La verdad en los bits adquisicion forense con ftk imager</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="pdf/Actividad16_Adquisicion_Forense.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act16.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="pdf/Actividad16_Adquisicion_Forense.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>Act17</h1>
-
-  <p>
-    <strong>La memoria del crimen: Análisis forense de memoria RAM con Volatility Framework 2.6</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="pdf/Actividad17_Analisis_Forense_RAM.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act17.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="pdf/Actividad17_Analisis_Forense_RAM.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-
-<section class="hero activity-section">
-
-  <h1>Act18</h1>
-
-  <p>
-    <strong>La investigación forense: la huella digital de un cibercriminal</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="pdf/Actividad18_Investigacion_Forense.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act18.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="pdf/Actividad18_Investigacion_Forense.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>Act19</h1>
-
-  <p>
-    <strong>Los primeros minutos cuentan: Adquisición forense en escenas del crimen digital</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="pdf/Actividad19.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/act19.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="pdf/Actividad19.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-
-
-<section class="hero activity-section">
-
-  <h1>PR03</h1>
-
-  <p>
-    <strong>PR03 · Operación Narcos: expediente Kowhai: Investigación y análisis forense digital · Escenario 2019 Narcos</strong>
-  </p>
-
-  <div class="button-group">
-    <a href="pdf/PR03_Operacion_Narcos.pdf" 
-       target="_blank" rel="noopener noreferrer" 
-       class="action-button pdf-button">
-      Abrir PDF
-    </a>
-
-    <button type="button" 
-            class="action-button html-button" 
-            onclick="cargarVista(this, 'actividades/PR03.html')">
-      Ver Página HTML
-    </button>
-  </div>
-
-  <div class="pdf-container">
-    <iframe
-      src="pdf/PR03_Operacion_Narcos.pdf" 
-      title="Visualizador de contenido" class="content-frame">
-    </iframe>
-  </div>
-
-</section>
-    
+    <div class="toolbar">
+      <h2>Actividades y proyectos</h2>
+      <input class="search" id="filterInput" type="search"
+             placeholder="Buscar actividad o proyecto..." aria-label="Buscar en el índice">
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Clave</th>
+            <th scope="col">Actividad / proyecto</th>
+            <th scope="col">Evidencias</th>
+          </tr>
+        </thead>
+        <tbody id="activityRows">
+          <tr>
+            <td class="code">Act.01</td>
+            <td><span class="activity-title">Análisis en grupo de un ciberataque real y su impacto empresarial</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act01.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="Act01_cno4.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.03</td>
+            <td><span class="activity-title">No presiones Esc... todavía.</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act03.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="Act03_cno4.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.04</td>
+            <td><span class="activity-title">Una página demasiado convincente</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act04.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="Act04_cno4.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.07</td>
+            <td><span class="activity-title">Road to Hall of Fame – File Path Traversal: simple case</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act07.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="Act07_cno4.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.08</td>
+            <td><span class="activity-title">Road to Hall of Fame – Traversal sequences blocked with absolute path bypass</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act08.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="Act08_cno4.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.09</td>
+            <td><span class="activity-title">Road to Hall of Fame – Traversal sequences stripped non-recursively</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act09.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="Act09_cno4.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.10</td>
+            <td><span class="activity-title">Road to Hall of Fame – Traversal sequences stripped with superfluous URL-decode</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act10.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="Act10_cno4.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.11</td>
+            <td><span class="activity-title">Road to Hall of Fame – File Path Traversal: validation of start of path</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act11.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="Act11_cno4.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.12</td>
+            <td><span class="activity-title">Road to Hall of Fame – Validation of file extension with null byte bypass</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act12.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="Act12_cno4.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.13</td>
+            <td><span class="activity-title">Red team report: pentesting My File Server 1</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act13.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="Act13_cno4.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.15</td>
+            <td><span class="activity-title">La fotografía como testigo: extracción de metadatos GPS para geolocalización</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act15.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="actividades/Act15.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.16</td>
+            <td><span class="activity-title">La verdad en los bits: adquisición forense con FTK Imager</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act16.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="pdf/Actividad16_Adquisicion_Forense.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.17</td>
+            <td><span class="activity-title">La memoria del crimen: extracción de evidencia de un volcado RAM</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act17.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="pdf/Actividad17_Analisis_Forense_RAM.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.18</td>
+            <td><span class="activity-title">La investigación forense: la huella digital de un cibercriminal</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act18.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="pdf/Actividad18_Investigacion_Forense.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">Act.19</td>
+            <td><span class="activity-title">Los primeros minutos cuentan: adquisición forense en escenas del crimen digital</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/act19.html" target="_blank" rel="noopener noreferrer">Ver actividad</a>
+              <a class="link-btn pdf" href="pdf/Actividad19.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">PR01</td>
+            <td><span class="activity-title">De la teoría a la práctica: walkthrough en acción (guía y video)</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="proyectos.html#pr01" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+              <a class="link-btn pdf" href="PR01_184286.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">PR02</td>
+            <td><span class="activity-title">Blindando la información: gobernanza y cumplimiento</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="proyectos.html#pr02" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+              <a class="link-btn pdf" href="pdf/PR02_Blindando_Informacion.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+          <tr>
+            <td class="code">PR03</td>
+            <td><span class="activity-title">Operación Narcos: expediente Kowhai</span></td>
+            <td><div class="links">
+              <a class="link-btn" href="actividades/PR03.html" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+              <a class="link-btn pdf" href="pdf/PR03_Operacion_Narcos.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="empty" id="emptyMessage">No se encontraron actividades con ese término.</div>
+    </div>
+
+    <p class="note">
+      Los enlaces abren en una pestaña nueva. Comprueba que cada archivo HTML y PDF exista en la ruta indicada
+      y que esté publicado antes de entregar el portafolio.
+    </p>
   </main>
 
-
-  <!-- FOOTER -->
   <footer>
-    <p>
-      © 2026 · Quetzal · Universidad Politécnica de San Luis Potosí
-    </p>
-
-    <p class="security">
-      Conexión segura · HTTPS
-    </p>
+    <p>© 2026 · Quetzal · Universidad Politécnica de San Luis Potosí</p>
+    <p>Road to Hall of Fame · CNO IV – Seguridad Informática</p>
   </footer>
-    <script>
-    // 1. Script Menú Desplegable Proyectos
-    (function () {
-      const toggle = document.querySelector('.dropdown-toggle');
-      const menu = document.getElementById('proyectos-list');
-      
-      if (toggle && menu) {
-        document.addEventListener('click', function (e) {
-          if (e.target === toggle) {
-            const hidden = menu.hasAttribute('hidden');
-            if (hidden) { 
-              menu.removeAttribute('hidden'); 
-              toggle.setAttribute('aria-expanded','true'); 
-            } else { 
-              menu.setAttribute('hidden',''); 
-              toggle.setAttribute('aria-expanded','false'); 
-            }
-            return;
-          }
-          if (!toggle.contains(e.target) && !menu.contains(e.target)) {
-            menu.setAttribute('hidden',''); 
-            toggle.setAttribute('aria-expanded','false');
-          }
-        });
 
-        document.addEventListener('keydown', function (e) {
-          if (e.key === 'Escape') { 
-            menu.setAttribute('hidden',''); 
-            toggle.setAttribute('aria-expanded','false'); 
-            toggle.focus(); 
-          }
-        });
-      }
-    })();
+  <script>
+    // Filtro local del índice.
+    const filterInput = document.getElementById("filterInput");
+    const rows = Array.from(document.querySelectorAll("#activityRows tr"));
+    const emptyMessage = document.getElementById("emptyMessage");
 
-    // 2. Control de Modales de Evidencia
-    function openLabModal(modalId) {
-      const modal = document.getElementById(modalId);
-      if (modal) {
-        modal.setAttribute('aria-hidden', 'false');
-        document.documentElement.style.overflow = 'hidden';
-      }
-    }
+    filterInput.addEventListener("input", () => {
+      const query = filterInput.value.trim().toLocaleLowerCase("es");
+      let visible = 0;
 
-    function closeLabModal(modalId) {
-      const modal = document.getElementById(modalId);
-      if (modal) {
-        modal.setAttribute('aria-hidden', 'true');
-        document.documentElement.style.overflow = '';
-      }
-    }
+      rows.forEach((row) => {
+        const matches = row.textContent.toLocaleLowerCase("es").includes(query);
+        row.hidden = !matches;
+        if (matches) visible++;
+      });
 
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') {
-        const activeModals = document.querySelectorAll('.lab-modal[aria-hidden="false"]');
-        activeModals.forEach(modal => {
-          closeLabModal(modal.id);
-        });
-      }
+      emptyMessage.style.display = visible === 0 ? "block" : "none";
     });
-    // Carga el HTML únicamente en el visor de la actividad cuyo botón se pulsó.
-    function cargarVista(boton, url) {
-      const seccion = boton.closest('.activity-section');
-      if (!seccion) return;
-
-      const iframe = seccion.querySelector('.content-frame');
-      if (!iframe) return;
-
-      iframe.src = url;
-      const titulo = seccion.querySelector('h1');
-      if (titulo) {
-        iframe.title = 'Vista HTML de ' + titulo.textContent.trim();
-      }
-    }
   </script>
-
 </body>
 </html>
